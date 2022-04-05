@@ -1,19 +1,23 @@
 # Welcome to the devop_cw_group_1 wiki!
 
 Members:
-Thant Aung Khant - 40501823,
+
+Thant Aung Khant - 40501823
+
 Hein Htet Naing - 40459278
+
 Arkar Maung - 40501812 (Scrum Master)
+
 Lyan Moe Kyaw - 40478615 (Product Owner)
 
 ## Code of Conduct Devop Group 1
 
-The team members must be on time at the meetings and finish b the time as agreed upon, schedule another meeting if necessary.
+1. The team members must be on time at the meetings and finish b the time as agreed upon, schedule another meeting if necessary.
 
-Commit only to what you are going to do and if you commit, do it. If you can't let the people that depend on you know as soon as possible.
+2. Commit only to what you are going to do and if you commit, do it. If you can't let the people that depend on you know as soon as possible.
 
-Share notes and opinion after meetings. Visibility is the key. Shoot and email after a meeting to all who might be interested.
+3. Share notes and opinion after meetings. Visibility is the key. Shoot and email after a meeting to all who might be interested.
 
-Work as a team at the same time. Every team member must be available to work together upon the set time.
+4. Work as a team at the same time. Every team member must be available to work together upon the set time.
 
-Prefer small things that you complete to big, long lasting tasks. Be it a github issue, small and done better than big and started.
+5. Prefer small things that you complete to big, long lasting tasks. Be it a github issue, small and done better than big and started.
