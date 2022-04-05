@@ -1,5 +1,10 @@
 # Welcome to the devop_cw_group_1 wiki!
 
+Members:
+Thant Aung Khant - 40501823,
+Hein Htet Naing - 40459278
+Arkar Maung - 40501812 (Scrum Master)
+Lyan Moe Kyaw - 40478615 (Product Owner)
 
 ## Code of Conduct Devop Group 1
 
