@@ -1,7 +1,7 @@
-Welcome to the devop_cw_group_1 wiki!
+# Welcome to the devop_cw_group_1 wiki!
 
 
-#Code of Conduct Devop Group 1
+## Code of Conduct Devop Group 1
 
 The team members must be on time at the meetings and finish b the time as agreed upon, schedule another meeting if necessary.
 
